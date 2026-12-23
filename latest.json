@@ -1,0 +1,14 @@
+{
+  "name": "DIALACCT",
+  "description": "Offline account viewer and editor: browse every account, find weak passwords, import and export",
+  "version": "1.0",
+  "tag": "DIALACCT-v1.0",
+  "published": "2026-12-23",
+  "setup": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.0/DIALACCT-v1.0-Setup.exe",
+  "setup_size": 454775,
+  "zip": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.0/DIALACCT-v1.0.zip",
+  "zip_size": 304410,
+  "release": "https://github.com/Dialsoft/dialacct-releases/releases/tag/DIALACCT-v1.0",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialacct-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialacct-releases/main/INSTALL.TXT"
+}
