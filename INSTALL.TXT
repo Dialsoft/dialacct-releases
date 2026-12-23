@@ -1,0 +1,61 @@
+DIALACCT v1.0 - offline account editor for The Major BBS v10
+============================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+One program, nothing else to install. The full manual is
+DIALACCT-Manual.pdf (press F1 in the program).
+
+Setup
+  Run DIALACCT-vX.Y-Setup.exe, or copy these files into C:\BBSV10\DIALACCT\
+
+Use
+  1. Double-click DIALACCT.EXE. You can look around while the BBS is up, if
+     Windows lets the file be read; to save, the BBS must be shut down.
+  2. Left and right arrow go from account to account.
+  3. Under Show, pick "Sysop with weak password" first, then "Any weak
+     password". New password gives an account a strong one.
+  4. Save changes. A backup is made first, in DIALACCT\BACKUP.
+
+Good to know
+  - Version 1.0 has been tested on made-up account files, not yet on a live
+    BBS. Keep your own copy of WGSUSR2.DAT before the first save.
+  - Backups, and exports with passwords, hold everyone's password in plain
+    text, because that is how the BBS stores them. Keep them private.
+  - Classes and keys are shown, not changed. Use the BBS's own menus.
+
+Files (all in C:\BBSV10\DIALACCT)
+  DIALACCT.EXE         the program
+  DIALACCT-Manual.pdf  the manual
+  DIALACCT.INI         your settings
+  DIALACCT.WRD         optional: your own list of bad passwords, one a line
+  DIALACCT.HTM, .TXT   the report
+  DIALACCT.LOG         what was changed and when (never passwords)
+  BACKUP\              the account file as it was before each save
+
+From a command prompt
+  DIALACCT [bbs-folder] /AUDIT                     write the report
+  DIALACCT [bbs-folder] /EXPORT file [/PASSWORDS]  export every account
+  DIALACCT [bbs-folder] /IMPORT file [/APPLY]      check, or do, an import
+  Exit code: 0 done, 1 the report found something to fix now, 2 failed.
+
+TESTING
+  Every build runs the test suite in tests/ and stops if anything fails. It
+  makes fake BBS folders in both Btrieve formats and three record sizes, checks
+  every finding and field, proves that a save changes only the intended
+  bytes, tries every refusal, and feeds the program damaged files, all under
+  AddressSanitizer and UndefinedBehaviorSanitizer. The Windows program is run
+  under Wine with a stand-in Btrieve engine that fails in five ways.
+
+SOURCES
+  - MBBS v10 module SDK (TheMajorBBS on GitHub, MBBS-v10-module-SDK):
+    UStructs.h (struct usracc, acclass, uaccext), USRACC.H (struct keyrec),
+    LOCKNKEY.H, WGSUEXT.H.
+  - The Major BBS v10 Server Developer's Guide, chapters 5, 9 and 24.
+  - The MajorBBS Emulation Project, wbtrv32 (github.com/mbbsemu/wbtrv32,
+    MIT License): the Btrieve file format, BTRCALL and test databases.
+  - NIST SP 800-63B section 5.1.1.2 (what makes a password weak), RFC 4180
+    (CSV), OWASP CSV Injection.
+
+CREDITS
+  By Marc (Dialsoft) and Claude (Anthropic AI).
+  Idea and direction by Marc; code, tests and research by Claude.
