@@ -1,14 +1,14 @@
 {
   "name": "DIALACCT",
-  "description": "A save no longer leaves the BBS's database engine running",
-  "version": "1.1",
-  "tag": "DIALACCT-v1.1",
+  "description": "Closing DIALACCT also closes the BBS's database engine, without asking",
+  "version": "1.2",
+  "tag": "DIALACCT-v1.2",
   "published": "2026-12-24",
-  "setup": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.1/DIALACCT-v1.1-Setup.exe",
-  "setup_size": 458578,
-  "zip": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.1/DIALACCT-v1.1.zip",
-  "zip_size": 308088,
-  "release": "https://github.com/Dialsoft/dialacct-releases/releases/tag/DIALACCT-v1.1",
+  "setup": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.2/DIALACCT-v1.2-Setup.exe",
+  "setup_size": 457995,
+  "zip": "https://github.com/Dialsoft/dialacct-releases/releases/download/DIALACCT-v1.2/DIALACCT-v1.2.zip",
+  "zip_size": 307644,
+  "release": "https://github.com/Dialsoft/dialacct-releases/releases/tag/DIALACCT-v1.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialacct-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialacct-releases/main/INSTALL.TXT"
 }
