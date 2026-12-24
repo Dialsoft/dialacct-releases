@@ -1,4 +1,4 @@
-DIALACCT v1.2 - offline account editor for The Major BBS v10
+DIALACCT v1.3.2 - offline account editor for The Major BBS v10
 ============================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
@@ -17,13 +17,14 @@ Use
   4. Save changes. A backup is made first, in DIALACCT\BACKUP.
 
 Good to know
-  - Version 1.2 has been tested on made-up account files, not yet on a live
+  - Version 1.3.2 has been tested on made-up account files, not yet on a live
     BBS. Keep your own copy of WGSUSR2.DAT before the first save.
   - Backups, and exports with passwords, hold everyone's password in plain
     text, because that is how the BBS stores them. Keep them private.
   - DIALACCT closes every .DAT file as soon as it has read or written it, and
-    takes the Btrieve engine (W32MKDE.EXE) with it when it exits, unless a
-    BBS or another program is using it.
+    asks the Btrieve engine (W32MKDE.EXE) to close when it exits, unless a
+    BBS or another program is using it. The engine can need half a minute, so
+    wait a minute before you start the BBS.
   - Classes and keys are shown, not changed. Use the BBS's own menus.
 
 Files (all in C:\BBSV10\DIALACCT)
