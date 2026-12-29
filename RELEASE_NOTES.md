@@ -2,6 +2,13 @@
 
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
+## v1.3.3 (2026-12-29) No more database engine popups
+
+> DIALACCT no longer makes the database engine ask "Client(s) active - Shutdown anyway ?"
+
+- **No more boxes titled "Microkernel Database Engine".** DIALACCT asked the BBS's database engine to close after adding accounts and on exit. While the engine still counted a program as connected, it answered with a box each time. DIALACCT no longer asks. It waits for the engine to close by itself.
+- **One button if the engine stays.** If it is still there 45 seconds after you close DIALACCT, you can close it with OK. DIALACCT offers this only while no BBS and no other program is using the database.
+
 ## v1.3.2 (2026-12-24) Gives the engine time to close
 
 > The database engine is asked to close and gets 45 seconds, instead of being forced after 2
